@@ -8,3 +8,4 @@ Galleries of Jekyll themes, which can easily be applied to the GitHub-hosted pag
 To do:
 
 - Sidebar for navigation
+- Roadmap for new users
