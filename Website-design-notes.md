@@ -4,3 +4,7 @@ Galleries of Jekyll themes, which can easily be applied to the GitHub-hosted pag
 - https://jekyllthemes.io/
 - http://jekyllthemes.org/
 - https://drjekyllthemes.github.io/
+
+To do:
+
+- Sidebar for navigation
