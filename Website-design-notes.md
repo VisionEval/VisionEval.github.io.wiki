@@ -9,3 +9,7 @@ To do:
 
 - Sidebar for navigation
 - Roadmap for new users
+
+Work off of these:
+- Minimial
+- [Hyde](http://hyde.getpoole.com/)
